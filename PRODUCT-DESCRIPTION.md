@@ -24,7 +24,7 @@ Your marker names become the basis for song names, exported filenames and projec
 
 ### No markers yet? Detect songs and review the results
 
-**Detect songs** renders the current Main stereo mix to a temporary analysis file and looks for pauses below your chosen level threshold. Set the silence threshold, minimum pause length and minimum song length. Analysis does not create or delete markers by itself.
+**Quick detection** reads the selected reference track directly and looks for pauses below your chosen level threshold. **Full mix detection** instead renders the Main stereo mix to a temporary analysis file. Set the silence threshold, minimum pause length and minimum song length. Analysis does not create or delete markers by itself.
 
 Review the proposed song names and start positions, edit them if needed, and use **Preview / pause** to check a boundary. Then choose how to handle existing markers:
 
@@ -144,4 +144,17 @@ Choose **2, 5 or 10 seconds** before and after the boundary, then press **Check 
 
 While a proposal preview is playing or paused, **Set boundary at playhead** places the selected boundary at that preview position, rounded to 0.01 seconds. It stops the preview and updates the waveform and numeric field. A position that crosses another boundary is rejected. This edits the proposal only; markers in LUNA change when you use **Create reviewed markers**.
 
-Tick **Reviewed** when a boundary is ready. The menu and counter show your progress. Moving that boundary clears its check; renaming a song keeps it. Checks are optional and remain only while this page is open. They are a review aid, not a requirement for marker creation.
+Tick **Reviewed** when a boundary is ready. The menu and counter show your progress. Moving that boundary clears its check; renaming a song keeps it. Checks are optional and are saved with the analysis. They are a review aid, not a requirement for marker creation.
+
+
+### Save and resume an analysis
+
+Song Batch opens in its own resizable LUNA window, initially **1440 × 920**. Open it from LUNA’s **Add Ons → Windows → Song Batch** menu. It no longer uses the App page/sidebar.
+
+A successful analysis is saved locally, including its waveform, reference track and detection settings. Valid edits to song names and boundaries, the selected transition, marker Keep/Replace mode and Reviewed checks are saved automatically. **Save now** saves pending valid changes immediately. Wait for **Saved locally** before quitting the helper; invalid names/ranges leave the previous valid save intact. The destructive REPLACE confirmation is never saved.
+
+After reopening the session or restarting the helper, choose **Restore saved analysis** to continue without reanalyzing. Song Batch compares the session’s clips, marker layout, tempo map, active playlists and source-file paths, sizes and modification times. A changed result is flagged as out of date and cannot be restored; run detection again. Full-mix saves do not detect every plug-in or mixer change, so rerun full-mix analysis after changing the mix.
+
+Saved data is stored per session package on this Mac under `~/Library/Application Support/trinidub/Song Batch/analyses`. It contains analysis/review data, not copies of the recordings. It survives replacing the helper folder, but is not embedded in the LUNA session or automatically transferred to another Mac. No upload or account is required.
+
+**Discard proposal** or **Forget saved analysis** removes that saved analysis. Successful marker creation also removes the completed proposal. Keep independent session backups; analysis storage is not a session backup.
