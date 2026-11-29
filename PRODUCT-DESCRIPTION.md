@@ -2,15 +2,17 @@
 
 **A faster rough-mix workflow for an entire concert or live act, built around song markers.**
 
-Work through a complete live recording in one place: identify the songs, preview the mix, adjust each song’s output level and batch-export stereo rough mixes. Use your own markers or let **Detect songs** analyze the Main mix and propose song boundaries for review.
+Work through a complete live recording in one place: identify the songs, preview the mix, adjust each song’s output level and batch-export stereo rough mixes. Use your own markers or use **Quick detection** on a reference audio track or **Full mix detection** on the Main mix to propose song boundaries for review.
 
 Once you have listened and decided which songs deserve further work, select **one, several or all songs**. Keep them as named session versions in the original LUNA package, or split the selection into independent song sessions, each starting at **0:00**. You do not have to split the whole concert just to develop a few chosen songs.
+
+**Saved analysis, in a dedicated window.** Song Batch automatically saves the waveform, edited song names and boundaries, reference track, detection settings and Reviewed checks locally. Resume the same concert later with **Restore saved analysis**. A resizable window gives the waveform, mixer and transition checks room to work; changed session material is flagged before restoration.
 
 ## A practical live-recording workflow
 
 1. Open the full concert or live-act session.
-2. Use existing markers, or analyze the Main mix to propose missing song markers.
-3. Review the boundaries, preview songs and adjust their individual output levels.
+2. Use existing markers, or analyze a reference track with Quick detection to propose song boundaries.
+3. Check transitions, edit boundaries and mark them Reviewed. Save your analysis to continue later. Preview songs and adjust their individual output levels.
 4. Export the selected stereo rough mixes in a batch for listening or review.
 5. Choose which songs to develop further and create their session versions or separate sessions.
 

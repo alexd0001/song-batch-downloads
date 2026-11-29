@@ -2,6 +2,8 @@
 
 **Fast rough mixes for a full concert or live act, built around song markers.**
 
+**Saved analysis, in a dedicated window.** Song Batch automatically saves the waveform, edited song names and boundaries, reference track, detection settings and Reviewed checks locally. Resume the same concert later with **Restore saved analysis**. A resizable window gives the waveform, mixer and transition checks room to work; changed session material is flagged before restoration.
+
 By **trinidub** · alex@trinidub.de · macOS only
 
 Turn LUNA markers into individual stereo exports, named song versions or separate song sessions. Preview selected songs, save an individual output level for each one and prepare a whole set in one batch.
