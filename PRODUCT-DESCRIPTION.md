@@ -134,3 +134,14 @@ The graphical review, boundary editing and marker Keep/Replace options remain th
 The **Main mix overview** displays real peak data from the selected reference track or analyzed Main render. Gold lines mark proposed song starts and the final End; gray dashed lines show existing markers. Drag a proposed boundary to adjust it, or enter its time in seconds. Adjacent starts define the song ranges, and boundaries cannot cross.
 
 Zoom from **1× to 16×** with **+ / −**, **Fit all**, the zoom menu or **Ctrl/⌘ + mouse wheel**, then scroll horizontally and click the waveform to audition that position in LUNA. The active song is highlighted with **Playing** and **Pause preview**; a paused song shows **Resume preview**. Stop clears the selection. Play/pause, Stop and the moving cursor help check transitions before creating markers. Arrow keys move the focused boundary by one second; Shift uses ten seconds and Alt uses 0.1 seconds. This is a coarse peak overview rather than a sample-level editor. Existing markers remain unchanged until you apply the reviewed proposal.
+
+
+### Check transitions before creating markers
+
+After detection, use **Check transitions** below the waveform to work through the proposed boundaries. **Previous**, **Next** and the boundary menu select a song start or the final End. The selected boundary is outlined in the waveform; navigation recenters the zoomed view without starting playback.
+
+Choose **2, 5 or 10 seconds** before and after the boundary, then press **Check transition** to hear the Main mix across it. The preview stops at the end of that short window. Pause and Resume let you inspect the same transition again. At the start or end of the recording the listening window is shortened to fit.
+
+While a proposal preview is playing or paused, **Set boundary at playhead** places the selected boundary at that preview position, rounded to 0.01 seconds. It stops the preview and updates the waveform and numeric field. A position that crosses another boundary is rejected. This edits the proposal only; markers in LUNA change when you use **Create reviewed markers**.
+
+Tick **Reviewed** when a boundary is ready. The menu and counter show your progress. Moving that boundary clears its check; renaming a song keeps it. Checks are optional and remain only while this page is open. They are a review aid, not a requirement for marker creation.

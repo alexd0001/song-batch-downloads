@@ -28,6 +28,17 @@ Zoom from **1× to 16×** with **+ / −**, **Fit all**, the zoom menu or **Ctrl
 
 Work through the full concert or live act, adjust per-song levels and export selected stereo rough mixes. After listening, choose one, several or all songs to develop further. Split only that selection into session versions or independent sessions starting at 0:00; the full concert does not have to become separate projects.
 
+
+### Check transitions before creating markers
+
+After detection, use **Check transitions** below the waveform to work through the proposed boundaries. **Previous**, **Next** and the boundary menu select a song start or the final End. The selected boundary is outlined in the waveform; navigation recenters the zoomed view without starting playback.
+
+Choose **2, 5 or 10 seconds** before and after the boundary, then press **Check transition** to hear the Main mix across it. The preview stops at the end of that short window. Pause and Resume let you inspect the same transition again. At the start or end of the recording the listening window is shortened to fit.
+
+While a proposal preview is playing or paused, **Set boundary at playhead** places the selected boundary at that preview position, rounded to 0.01 seconds. It stops the preview and updates the waveform and numeric field. A position that crosses another boundary is rejected. This edits the proposal only; markers in LUNA change when you use **Create reviewed markers**.
+
+Tick **Reviewed** when a boundary is ready. The menu and counter show your progress. Moving that boundary clears its check; renaming a song keeps it. Checks are optional and remain only while this page is open. They are a review aid, not a requirement for marker creation.
+
 ## Export with individual song levels
 
 Select the marker ranges to export. Set each song’s saved **Song level** from −24 to +12 dB; the same additional Main trim is applied during preview and native rendering, then its baseline is restored. This is manual gain adjustment, not loudness normalization or limiting. Positive gain can clip. Ordinary channel-mixer adjustments affect the actual session mix.
@@ -73,8 +84,8 @@ The full-session checkpoint restores the original mix and saved song adjustments
 
 Get both files from the [latest release](https://github.com/alexd0001/song-batch-downloads/releases/latest):
 
-1. **Song-Batch-0.9.2.lunaaddon**
-2. **Song-Batch-macOS-Helper-0.9.2.zip**
+1. **Song-Batch-0.10.0.lunaaddon**
+2. **Song-Batch-macOS-Helper-0.10.0.zip**
 
 Requirements: **macOS, LUNA 3.1.2+, Node.js 22+, FFmpeg and FFprobe**. Install these separately; they are not bundled. No developer checkout or npm install is needed.
 
