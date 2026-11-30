@@ -1,2 +1,2 @@
-7f71fd7e398a0d7c1384e163b0c4697394dbeee5817e51835cc050c11151a37c  Song-Batch-0.11.0.lunaaddon
-59be52db6d03c5a9c3f9a08a198940e8ec5ba28fa49030feeb3f0d613420051e  Song-Batch-macOS-Helper-0.11.0.zip
+113d2e91ec6ccdc06fc266ae147c1c66116b3f56fe68e0a6918e3bd802a15c40  Song-Batch-0.12.0.lunaaddon
+cd0abbc83ec07e27faa9b5a8ba23471e3503fff388dd4b3de31bf28402472a2e  Song-Batch-macOS-Helper-0.12.0.zip

@@ -8,6 +8,21 @@ Once you have listened and decided which songs deserve further work, select **on
 
 **Saved analysis, in a dedicated window.** Song Batch automatically saves the waveform, edited song names and boundaries, reference track, detection settings and Reviewed checks locally. Resume the same concert later with **Restore saved analysis**. A resizable window gives the waveform, mixer and transition checks room to work; changed session material is flagged before restoration.
 
+**Reusable exports and song-by-song loudness checks.** Choose MP3/320 Listening copy or WAV/24-bit Rough mix, or save your own format, filename and destination preset. Measure LUFS-I and True Peak for selected songs or the actual exported WAV/MP3 files; measured exports include a CSV report. Song levels stay under your control.
+
+
+## Export presets and loudness measurement
+
+**Listening copy** selects MP3 at 320 kbit/s; **Rough mix** selects 24-bit WAV. Both use 44.1 kHz and numbered marker names. Custom presets store format/quality, real-time rendering, filename options, an optional destination folder and the measure-after-export checkbox. Choose a custom name and **Save preset**; selecting it again restores those settings. Saving the same selected custom name updates it; a different name creates a new preset. Built-ins cannot be overwritten or deleted. Presets never change saved Song levels.
+
+Leave the destination blank to use LUNA’s export folder, or enter/choose another absolute path. A fresh timestamped Song Batch subfolder is created for each export. Custom presets are local to this Mac under `~/Library/Application Support/trinidub/Song Batch/export-presets.json`, separate from the helper folder.
+
+**Measure selected songs** renders the selected marker ranges through the native Main mix with each saved Song level, then measures integrated **LUFS-I**, **True Peak (dBTP)** and loudness range with FFmpeg. It creates no listening exports and removes its temporary render directory. This takes render and analysis time; Quick Detection is not used as a substitute for measuring the mix.
+
+Alternatively, enable **Measure LUFS-I and True Peak after export**. This measures the final WAV or MP3 file, including conversion/codec effects, and writes **Loudness Report.csv** beside the exports. The song list identifies whether a result is from a Main render or exported file and the Song level used. Measurement reports are snapshots: changing that level or marker range flags them for remeasurement; mixer/plug-in changes require you to remeasure explicitly. In-app results last for the helper run; exported CSV reports remain on disk.
+
+Measurement never normalizes audio or writes new Song levels. Adjust levels manually and render/measure again to check the result; a gain change before nonlinear plug-ins is not necessarily a matching change at the output. Silence/below-gate audio is distinguished from valid numeric LUFS. A true peak of 0 dBTP or higher is highlighted. Measurement uses FFmpeg’s input-analysis values; processed filter output is discarded. See [FFmpeg loudnorm documentation](https://ffmpeg.org/ffmpeg-filters.html#loudnorm).
+
 ## A practical live-recording workflow
 
 1. Open the full concert or live-act session.
