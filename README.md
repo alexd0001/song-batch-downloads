@@ -1,12 +1,14 @@
 # Song Batch
 
-**Fast rough mixes for a full concert or live act, built around song markers.**
-
-**Saved analysis, in a dedicated window.** Song Batch automatically saves the waveform, edited song names and boundaries, reference track, detection settings and Reviewed checks locally. Resume the same concert later with **Restore saved analysis**. A resizable window gives the waveform, mixer and transition checks room to work; changed session material is flagged before restoration.
+Turn a full concert into individual song exports with per-song levels, then split your chosen songs into LUNA versions or separate sessions. Use existing markers or detect song boundaries automatically, preview and refine them on a waveform, and prepare stereo rough mixes in one batch.
 
 By **trinidub** · alex@trinidub.de · macOS only
 
-Turn LUNA markers into individual stereo exports, named song versions or separate song sessions. Preview selected songs, save an individual output level for each one and prepare a whole set in one batch.
+## From a live recording to your next mix
+
+Work through an entire concert or live act in one dedicated window: audition songs, adjust their individual output levels and export listening copies before deciding which songs to develop further. Create named LUNA session versions within the original session package, or independent song sessions, with each selected song starting at 0:00.
+
+**Saved analysis, in a dedicated window.** Song Batch automatically saves the waveform, edited song names and boundaries, reference track, detection settings and Reviewed checks locally. Resume the same concert later with **Restore saved analysis**. A resizable window gives the waveform, mixer and transition checks room to work; changed session material is flagged before restoration.
 
 **Reusable exports and song-by-song loudness checks.** Choose MP3/320 Listening copy or WAV/24-bit Rough mix, or save your own format, filename and destination preset. Measure LUFS-I and True Peak for selected songs or the actual exported WAV/MP3 files; measured exports include a CSV report. Song levels stay under your control.
 
