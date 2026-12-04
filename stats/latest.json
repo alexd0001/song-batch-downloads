@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "alexd0001/song-batch-downloads",
-  "sampled_at": "2026-12-03T07:53:11Z",
+  "sampled_at": "2026-12-04T15:03:20Z",
   "releases": [
     {
       "id": 467406999,
@@ -19,7 +19,7 @@
           "id": 826144043,
           "name": "Song-Batch-0.12.0.lunaaddon",
           "category": "add-on",
-          "downloads": 0
+          "downloads": 15435
         },
         {
           "id": 826144045,
@@ -45,7 +45,7 @@
           "id": 811576569,
           "name": "Song-Batch-0.12.0.lunaaddon",
           "category": "add-on",
-          "downloads": 38098
+          "downloads": 38116
         },
         {
           "id": 811576568,
@@ -77,7 +77,7 @@
           "id": 808102688,
           "name": "Song-Batch-macOS-Helper-0.11.0.zip",
           "category": "helper/setup",
-          "downloads": 2
+          "downloads": 3
         }
       ]
     },
@@ -305,7 +305,7 @@
           "id": 796741301,
           "name": "Song-Batch-0.6.4.lunaaddon",
           "category": "add-on",
-          "downloads": 837
+          "downloads": 1164
         },
         {
           "id": 796741302,
