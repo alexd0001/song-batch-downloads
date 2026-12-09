@@ -1,6 +1,6 @@
 # Download statistics
 
-Last collected: **2026-12-08T18:46:15Z** (UTC).
+Last collected: **2026-12-09T21:21:08Z** (UTC).
 
 **Downloads, not installations or unique users.** Re-downloads, updates, automated clients and our own verification downloads are included. USB/offline transfers are not counted. Add-On and helper/setup downloads are shown separately; do not add them together to estimate users.
 
@@ -10,7 +10,7 @@ Collected daily by GitHub Actions from GitHub’s aggregate release counters. No
 
 | Version | Add-On downloads | Helper/setup downloads |
 | --- | ---: | ---: |
-| v0.12.0-listing.1 | 66360 | 1 |
+| v0.12.0-listing.1 | 80717 | 1 |
 | v0.12.0 | 38116 | 2 |
 | v0.11.0 | 10663 | 3 |
 | v0.10.0 | 196 | 2 |
@@ -21,14 +21,14 @@ Collected daily by GitHub Actions from GitHub’s aggregate release counters. No
 | v0.7.0 | 322 | 2 |
 | v0.6.6 | 2841 | 2 |
 | v0.6.5 | 8896 | 2 |
-| v0.6.4 | 1730 | 3 |
+| v0.6.4 | 1731 | 3 |
 
 ## By file
 
 | Version | File | Category | Downloads |
 | --- | --- | --- | ---: |
 | v0.12.0-listing.1 | SHA256SUMS.txt | checksum (excluded) | 1 |
-| v0.12.0-listing.1 | Song-Batch-0.12.0.lunaaddon | add-on | 66360 |
+| v0.12.0-listing.1 | Song-Batch-0.12.0.lunaaddon | add-on | 80717 |
 | v0.12.0-listing.1 | Song-Batch-macOS-Helper-0.12.0.zip | helper/setup | 1 |
 | v0.12.0 | SHA256SUMS.txt | checksum (excluded) | 2 |
 | v0.12.0 | Song-Batch-0.12.0.lunaaddon | add-on | 38116 |
@@ -61,7 +61,7 @@ Collected daily by GitHub Actions from GitHub’s aggregate release counters. No
 | v0.6.5 | Song-Batch-0.6.5.lunaaddon | add-on | 8896 |
 | v0.6.5 | Song-Batch-macOS-Helper-0.6.5.zip | helper/setup | 2 |
 | v0.6.4 | SHA256SUMS.txt | checksum (excluded) | 3 |
-| v0.6.4 | Song-Batch-0.6.4.lunaaddon | add-on | 1730 |
+| v0.6.4 | Song-Batch-0.6.4.lunaaddon | add-on | 1731 |
 | v0.6.4 | Song-Batch-macOS-Helper-0.6.4.zip | helper/setup | 3 |
 
 ## History and interpretation
