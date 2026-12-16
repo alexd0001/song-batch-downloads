@@ -8,7 +8,7 @@ Adjust each song's start and end independently of its session markers. Add optio
 
 ## Loudness analysis per song
 
-Measure integrated LUFS and true peak, compare the selected songs and suggest individual Song-level adjustments. Apply suggestions only after the user's choice. Define the measurement point and headroom policy clearly; manual gain adjustment alone is not loudness normalization or limiting.
+Integrated LUFS and True Peak measurement and CSV reports are already included. Next: compare the selected songs and suggest individual Song-level adjustments. Apply suggestions only after the user's choice. Define the measurement point and headroom policy clearly; manual gain adjustment alone is not loudness normalization or limiting.
 
 ## Review and open song projects
 
@@ -16,7 +16,7 @@ Show a preflight summary with each selected name, range, duration, destination, 
 
 ## Export presets
 
-Save named presets such as Listening MP3 and Master WAV, with format, bit depth or bitrate, naming rules and destination preferences. Keep the current 44.1 kHz export policy explicit.
+Named export presets are already included. Since 0.12.2 they also store the selectable output sample rate. Future work could add preset import/export and sharing.
 
 ## Multiple formats in one batch
 
@@ -33,3 +33,7 @@ Song-project creation can retain the original native mix with a saved Song Batch
 ## Implemented in 0.7.0
 
 Reviewed automatic song-marker proposals from Main-mix pause/level analysis, with adjustable threshold, pause and minimum-song lengths. Existing markers can be preserved or explicitly replaced; proposal review, preview, marker backup and transaction verification are included. This does not implement musical-title recognition or the independent per-song boundary/tail controls planned above.
+
+## Implemented in 0.12.2
+
+Selectable WAV output rates through 192 kHz and MP3 at 44.1/48 kHz; song-project tempo and chord transfer; repeated identical time signatures no longer block project creation. Actual time-signature/key-change transfer remains a future enhancement.

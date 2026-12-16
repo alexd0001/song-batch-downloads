@@ -66,7 +66,7 @@ Export one stereo file for each selected marker range, using LUNA’s native ren
 
 - **WAV:** 16-bit, 24-bit or 32-bit float.
 - **MP3:** 128, 192, 256 or 320 kbit/s.
-- **Sample rate:** 44.1 kHz for all audio exports.
+- **Sample rate:** WAV at 44.1, 48, 88.2, 96, 176.4 or 192 kHz; MP3 at 44.1 or 48 kHz. LUNA renders at the engine rate and FFmpeg converts when needed. Upsampling adds no detail.
 - **Filenames:** use marker names, optional text before or after the name, custom text and numbering.
 - **Original renders:** retained in a **LUNA Originals** subfolder.
 
@@ -123,7 +123,7 @@ The helper is required; importing the Add On alone does not start it. No develop
 
 ## Current limitations
 
-Song-project creation requires constant tempo, time signature and key. Frozen channels and lyrics, chord or section tracks are not supported. New song projects keep the session’s original sample rate; audio exports use 44.1 kHz.
+Song projects inherit the tempo at their start marker, preserve internal tempo changes and crop/rebase the chord ruler. Actual time-signature/key changes, frozen channels and lyrics/section tracks remain unsupported. New song projects keep the session’s original sample rate; audio exports use the selected output sample rate.
 
 Nonzero song-level adjustments require Main automation in Read or Off, no Main-trim automation and sufficient available trim range. Unsupported settings are rejected before applying the adjustment.
 
