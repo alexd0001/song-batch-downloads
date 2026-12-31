@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "alexd0001/song-batch-downloads",
-  "sampled_at": "2026-12-30T14:31:35Z",
+  "sampled_at": "2026-12-31T14:43:28Z",
   "releases": [
     {
       "id": 484795484,
@@ -19,7 +19,7 @@
           "id": 890464065,
           "name": "Song-Batch-0.12.2.lunaaddon",
           "category": "add-on",
-          "downloads": 198833
+          "downloads": 213784
         },
         {
           "id": 890464070,
